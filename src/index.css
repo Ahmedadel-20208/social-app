@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "@heroui/styles"; 
+
+@theme{
+    --color-main: #001f6b;
+    
+}
+body {
+    font-family: 'segoe ui', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f4f6;
+}
+@layer utilities {
+    .container{
+        margin: auto;
+    }
+}
